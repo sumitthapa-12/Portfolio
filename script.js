@@ -4,14 +4,14 @@
 const DATA = {
   // Replace the [placeholders]. Leave links as '' until you have them.
   profile: {
-    name: '[Your Full Name]',
+    name: 'SUMIT THAPA',
     title: 'International Education Consultancy Professional',
-    email: '',      // 'you@example.com'
-    phone: '',      // '+97798XXXXXXXX'
-    whatsapp: '',   // digits only with country code: '97798XXXXXXXX'
+    email: 'sumitthapa944@gmail.com',      // 'you@example.com'
+    phone: '+977-9869007257',      // '+97798XXXXXXXX'
+    whatsapp: '+977-9869007257',   // digits only with country code: '97798XXXXXXXX'
     linkedin: '',   // full https:// profile address
     facebook: '',
-    location: 'Nepal'
+    location: 'New Baneshwor, Nepal'
   },
   // Company website: add once you have confirmed it
   companyUrl: '',
@@ -68,7 +68,8 @@ const DATA = {
   schools: [
     // Add each official website after confirming it
     { name: 'Vidhya Sanskar Secondary School', url: '', years: '2017–2019', award: 'Grade XII / Plus Two' },
-    { name: 'SchEMS', url: '', years: '2019–2025', award: 'Bachelor of Computer Application (BCA)' }
+    { name: 'SchEMS', url: '', years: '2019–2025', award: 'Bachelor of Computer Application (BCA)' },
+    { name: 'Medhavi College', url: 'https://medhavicollege.edu.np/', years: '2026–Present', award: 'MCSIT (Running)' }
   ]
 };
 
@@ -136,13 +137,7 @@ render('#details', [
 render('#social', [['LinkedIn', linkedin], ['Facebook', facebook]].filter(([, u]) => u), ([n, u]) => `<a href="${u}" ${external}>${n}</a>`);
 
 /* CV buttons: explain instead of downloading an error page if the PDF is missing */
-fetch('assets/cv/my-cv.pdf', { method: 'HEAD' }).then((res) => {
-  if (res.ok) return;
-  $$('a.cv').forEach((a) => {
-    a.removeAttribute('download');
-    a.addEventListener('click', (e) => { e.preventDefault(); a.textContent = 'CV not available yet'; });
-  });
-}).catch(() => {}); // Opened as a local file: keep the normal link
+
 
 /* ===== Mobile menu ===== */
 const menu = $('.menu');
