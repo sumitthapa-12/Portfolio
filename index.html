@@ -1,200 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sumit Thapa | Documentation & GS Officer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>International Education Consultancy Professional | Portfolio</title>
+  <meta name="description" content="Portfolio of an international education consultancy professional in Nepal: student counselling, applications, GS documentation and visa preparation.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="International Education Consultancy Professional">
+  <meta property="og:description" content="Turning student aspirations into successful international education journeys.">
+  <!-- After publishing, add og:url and og:image with full https:// addresses -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","jobTitle":"International Education Consultancy Professional","address":{"@type":"PostalAddress","addressCountry":"NP"},"worksFor":{"@type":"Organization","name":"OAA Study Nepal"},"alumniOf":[{"@type":"EducationalOrganization","name":"Vidhya Sanskar Secondary School"},{"@type":"EducationalOrganization","name":"SchEMS"}],"knowsLanguage":["Nepali","German"]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Header / Navigation -->
-  <header class="navbar">
-    <div class="container nav-content">
-      <a href="#home" class="logo">Sumit<span>.</span></a>
-
-      <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#expertise">Expertise</a>
-        <a href="#workflow">Process</a>
-        <a href="#destinations">Destinations</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="nav-actions">
-        <button id="themeToggle" class="icon-btn" aria-label="Toggle Dark Mode" title="Toggle Theme">
-          🌙
-        </button>
-        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Toggle Menu">
-          ☰
-        </button>
-      </div>
-    </div>
+  <!-- Sticky navigation; links are generated from DATA.nav -->
+  <header class="header">
+    <a class="brand" href="#home" data-bind="name"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"></nav>
+    <a class="btn gold cv" href="assets/cv/my-cv.pdf" download>Download CV</a>
   </header>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="container hero-grid">
-      <div class="hero-text reveal">
-        <p class="badge">Education Consultancy Specialist</p>
-        <h1>Hi, I'm <span class="accent">Sumit Thapa</span></h1>
-        <h2 class="typing-line">Specializing in <span id="typedText"></span><span class="cursor">|</span></h2>
-        <p class="subtitle">
-          Dedicated <strong>Documentation Officer & GS (Genuine Student) Officer</strong> helping students achieve smooth university admissions, compliant financial assessments, and high visa success rates for Australia, New Zealand, and beyond.
-        </p>
-        <div class="hero-buttons">
-          <a href="#expertise" class="btn btn-primary">Core Expertise</a>
-          <a href="#contact" class="btn btn-outline">Get in Touch</a>
-        </div>
+  <main id="main">
+    <!-- 1. Hero -->
+    <section id="home" class="hero dark">
+      <div>
+        <h1>International Education Consultancy Professional</h1>
+        <p class="role">Turning Student Aspirations into Successful International Education Journeys.</p>
+        <p>An international education consultancy professional with over five years of experience in student counselling, university applications, documentation, Genuine Student (GS) applications, admission processing, and visa application preparation.</p>
+        <p class="actions"><a class="btn gold" href="#experience">Explore My Experience</a> <a class="btn cv" href="assets/cv/my-cv.pdf" download>Download My CV</a></p>
       </div>
+      <figure class="photo" data-fallback="Your photo">
+        <img src="assets/profile/profile.jpg" alt="Portrait of the consultant" width="400" height="500">
+      </figure>
+    </section>
 
-      <div class="hero-image reveal">
-        <div class="image-wrapper">
-          <img src="Sumit.jpg" alt="Sumit Thapa - Documentation & GS Officer" />
-        </div>
-      </div>
-    </div>
-  </section>
+    <!-- 2. Summary -->
+    <section id="about">
+      <h2>About me</h2>
+      <p class="lead">I have more than five years of experience in the international education consultancy sector. I started my professional journey at OAA Study Nepal as a Documentation Officer and Administration Officer. After gaining experience and developing my professional capabilities, I transitioned into the roles of GS Officer and IT Support.</p><p class="lead">Throughout my career, I have been involved in various stages of international student admissions, including student counselling, university and college applications, document preparation, Genuine Student (GS) applications, offer acceptance, Confirmation of Enrolment (CoE), and visa application preparation.</p><p class="lead">My primary experience is in Australian student applications, where I have handled cases from the initial counselling stage through university applications and CoE acceptance.</p><p class="lead">I also have knowledge of the New Zealand admission process, including documentation, Approval in Principle (AIP), and Funds Transfer Scheme (FTS) account preparation.</p><p class="lead">Apart from student processing, I have developed experience in identifying suitable websites, software, online tools, and office technologies that improve documentation workflows, reduce repetitive tasks, save time, and increase office productivity.</p>
+    </section>
 
-  <!-- About Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title reveal">About Me</h2>
-      <div class="about-card reveal">
-        <p>
-          As a detail-oriented Documentation & GS Officer in the international education sector, I bridge the gap between aspiring students and global institutions. I specialize in auditing academic credentials, verifying sponsor financials, preparing strong Genuine Student (GS) / Statement of Purpose (SOP) narratives, and ensuring every application file meets strict institutional and immigration compliance standards.
-        </p>
-        <div class="stats-grid">
-          <div class="stat">
-            <h3>100%</h3>
-            <p>Compliance Focus</p>
-          </div>
-          <div class="stat">
-            <h3>Zero</h3>
-            <p>Error File Audits</p>
-          </div>
-          <div class="stat">
-            <h3>Fast</h3>
-            <p>Offer Turnaround</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+    <!-- 3. Experience -->
+    <section id="experience" class="alt">
+      <h2>Professional experience</h2>
+      <article class="card job">
+        <header>
+          <a class="company" data-company target="_blank" rel="noopener noreferrer">
+            <span class="logo" data-fallback="OAA"><img src="assets/companies/oaa-study-nepal.png" alt="" width="64" height="64" loading="lazy"></span>
+            <strong>OAA Study Nepal</strong>
+          </a>
+          <p>2020 – Present</p>
+        </header>
+        <h3>Career progression</h3><ol class="chips" id="positions"></ol>
+        <h3>Roles and responsibilities</h3>
+        <ul class="columns" id="duties"></ul>
+      </article>
+    </section>
 
-  <!-- Expertise Section -->
-  <section id="expertise" class="section alt-bg">
-    <div class="container">
-      <h2 class="section-title reveal">Core Expertise</h2>
-      <div class="skills-grid reveal">
-        <div class="skill-card">
-          <h3>GS & SOP Assessment</h3>
-          <p>Evaluating study gaps, career progression, course relevance, and home-country ties to craft strong Genuine Student submissions.</p>
-        </div>
-        <div class="skill-card">
-          <h3>Financial Documentation</h3>
-          <p>Auditing bank statements, education loans, tax clearances, business registrations, CA reports, and property valuations.</p>
-        </div>
-        <div class="skill-card">
-          <h3>Admissions & CoE Processing</h3>
-          <p>Managing university portals, offer letters, conditional clearances, fee receipts, and Confirmation of Enrolment (CoE) files.</p>
-        </div>
-        <div class="skill-card">
-          <h3>Compliance & Verification</h3>
-          <p>Checking PTE/IELTS scorecards, relationship/surname verifications, notarized translations, and sponsor affidavits.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    <section id="expertise"><h2>Professional expertise</h2><div class="grid wide" id="expertCards"></div></section>
 
-  <!-- Workflow / Process Section -->
-  <section id="workflow" class="section">
-    <div class="container">
-      <h2 class="section-title reveal">My Application Workflow</h2>
-      <div class="projects-grid">
+    <section id="achievements" class="dark">
+      <h2>Professional achievements</h2>
+      <div class="grid" id="stats"></div>
+      <p class="note">Figures reflect my reported professional experience. They are not independently verified company statistics.</p>
+    </section>
 
-        <article class="project-card reveal">
-          <div class="project-tag">Step 01</div>
-          <h3>Profile & Document Audit</h3>
-          <p>Thorough screening of academic transcripts, English proficiency scores, passport validity, and study gap history to identify missing items early.</p>
-        </article>
+    <section id="institutions" class="alt">
+      <h2>Institutions I’ve Worked With</h2>
+      <p class="lead">Professional exposure to international education providers through student application and admission processes. This does not indicate an official partnership.</p>
+      <div id="uniGroups"></div>
+    </section>
 
-        <article class="project-card reveal">
-          <div class="project-tag">Step 02</div>
-          <h3>GS Interview & Drafting</h3>
-          <p>Guiding students through Genuine Student requirements, conducting mock GS interviews, and structuring clear, evidence-backed narratives.</p>
-        </article>
+    <!-- 11–12. Education and languages -->
+    <section id="education">
+      <h2>Academic background</h2>
+      <ol class="education" id="schools"></ol>
+    </section>
+    <section id="skills" class="alt"><h2>Major Professional Skills</h2><div class="grid" id="majorSkills"></div></section>
+    <section id="additional" class="dark"><h2>Additional Skills</h2><ul class="chips" id="extraSkills"></ul></section>
+    <section id="languages"><h2>Language proficiency</h2><div class="grid" id="langs"></div></section>
+    <section id="cv" class="alt">
+      <h2>Explore My Professional Journey</h2>
+      <p class="lead">Discover my professional experience, academic background, skills, and expertise in international education consultancy.</p>
+      <a class="btn gold cv" href="assets/cv/my-cv.pdf" download>Download My CV</a>
+    </section>
+    <section id="contact"><h2>Contact me</h2><div class="grid" id="details"></div></section>
+  </main>
 
-        <article class="project-card reveal">
-          <div class="project-tag">Step 03</div>
-          <h3>Financial & Sponsor Verification</h3>
-          <p>Cross-checking source of wealth, tax clearances, salary slips, and gift/sponsorship declarations to ensure seamless university and visa compliance.</p>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Key Destinations Section -->
-  <section id="destinations" class="section alt-bg">
-    <div class="container">
-      <h2 class="section-title reveal">Target Study Destinations</h2>
-      <div class="skills-grid reveal">
-        <div class="skill-card">
-          <h3>Australia</h3>
-          <p>Higher Education & VET applications, Genuine Student (GS) compliance, and CoE processing.</p>
-        </div>
-        <div class="skill-card">
-          <h3>New Zealand</h3>
-          <p>Universities & Institutes of Technology admissions, FTS/sponsor verification, and offer management.</p>
-        </div>
-        <div class="skill-card">
-          <h3>UK / Canada / Europe</h3>
-          <p>SOP review, CAS/LOA documentation checklists, and financial credibility verification.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="section">
-    <div class="container">
-      <h2 class="section-title reveal">Get In Touch</h2>
-      <div class="contact-wrapper reveal">
-        <p class="contact-intro">
-          Looking for a dedicated Documentation & GS Officer or need help with international student admissions? Send me a message below.
-        </p>
-
-        <form id="contactForm" class="contact-form">
-          <div class="form-group">
-            <label for="name">Your Name</label>
-            <input type="text" id="name" placeholder="Enter your name" required />
-          </div>
-          <div class="form-group">
-            <label for="email">Your Email</label>
-            <input type="email" id="email" placeholder="Enter your email" required />
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary full-width">Send Message</button>
-          <p id="formStatus" class="form-status"></p>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <p>© <span id="year"></span> Sumit Thapa — Documentation & GS Officer. All rights reserved.</p>
-    </div>
+  <!-- 14. Footer -->
+  <footer class="dark">
+    <p><strong data-bind="name"></strong><br><span data-bind="title"></span></p>
+    <nav id="footerNav" aria-label="Footer"></nav>
+    <p id="social"></p>
+    <p>&copy; <span id="year"></span> <span data-bind="name"></span></p>
   </footer>
-
-  <script src="script.js"></script>
+  <a class="top" href="#home" hidden>Back to top</a>
 </body>
 </html>
