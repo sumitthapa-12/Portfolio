@@ -46,7 +46,7 @@ const DATA = {
   // [name, website, logo file name in assets/universities/]
   universities: {
     Australia: [
-      ['University of Notre Dame Australia', 'https://www.notredame.edu.au/', 'assets/notre-dame.png'],
+      ['University of Notre Dame Australia', 'https://www.notredame.edu.au/', 'notre-dame.png'],
       ['Victoria University', 'https://www.vu.edu.au/', 'victoria-university'],
       ['University of Newcastle', 'https://www.newcastle.edu.au/', 'newcastle'],
       ['University of Tasmania', 'https://www.utas.edu.au/', 'tasmania'],
